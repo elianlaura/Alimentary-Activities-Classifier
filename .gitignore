@@ -25,3 +25,9 @@ JOBS_REPORT.md
 *.code-workspace
 # archived checkpoints ARE versioned (small, needed to reproduce Table I)
 !artifacts/legacy/**/*.keras
+
+# Local export inputs and generated experiment runs
+/saved_models/
+/misc/
+/a2_cabigru1_export/runs*/
+*.gitignore

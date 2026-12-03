@@ -1,0 +1,621 @@
+{
+  "config_sha256": "43d958cde9b6e0becf35fdb8e92a8708309308e5da9ff516454b54446a608a72",
+  "inputs": {
+    "attn_gen/data/corpus_diff_attn_x1/corpus.npy": {
+      "sha256": "a4376eb9a8f9ec2d84fb0cc66eed5a80e6a2d250a1126c2b8db4d60f6b477415",
+      "bytes": 117864128,
+      "mtime_ns": 1791999234000000000
+    },
+    "attn_gen/data/corpus_diff_attn_x1/labels.npy": {
+      "sha256": "617fcd06df7ef0b25b88e43fd629cca5140ee011847d62452ade5de382702938",
+      "bytes": 13224,
+      "mtime_ns": 1791999234000000000
+    },
+    "attn_gen/data/corpus_diff_attn_x1/manifest.json": {
+      "sha256": "32ce1540fdaaa5d86c7dfb5608aa3732307ac01c92ad9b41ceff5b5603d52bdb",
+      "bytes": 380,
+      "mtime_ns": 1791999234000000000
+    },
+    "attn_gen/data/generator_data/drink_w24.json": {
+      "sha256": "01886b22a996d82eb633ed411f2c83fcaa2040f067380674ff06383cf314f6fa",
+      "bytes": 1010,
+      "mtime_ns": 1790859571000000000
+    },
+    "attn_gen/data/generator_data/drink_w24.npy": {
+      "sha256": "1be16e55dffc0e96fc374c22dbfac07c8ef4b276e8e3b652e55d405d5f425c4a",
+      "bytes": 221149568,
+      "mtime_ns": 1790859571000000000
+    },
+    "attn_gen/data/generator_data/eat_w24.json": {
+      "sha256": "c573567a7867a3ec4cd58d4c38ba81108afaa8b7fd7ee922118647abb3007935",
+      "bytes": 1008,
+      "mtime_ns": 1790859573000000000
+    },
+    "attn_gen/data/generator_data/eat_w24.npy": {
+      "sha256": "3b57f42b24530b2b645c03dce8d6ef3f729296f097404f1d1d7d6192ff14a7e7",
+      "bytes": 231448448,
+      "mtime_ns": 1790859573000000000
+    },
+    "attn_gen/data/generators/attn_drink_w24/config.json": {
+      "sha256": "2397b5a287568984ac9ca4cae3000c8c769e2e3962daecc12d7c41e18bd24511",
+      "bytes": 1085,
+      "mtime_ns": 1791934357000000000
+    },
+    "attn_gen/data/generators/attn_drink_w24/model_100000.pt": {
+      "sha256": "6fc81e33ebb3a2f4904ed5d69457bc4421889844d3afdcef7a32955533636098",
+      "bytes": 107729381,
+      "mtime_ns": 1791967164000000000
+    },
+    "attn_gen/data/generators/attn_drink_w24/samples_shard0.json": {
+      "sha256": "f7f3cfdb7600bfef9228eaf5581f8710794395ba52f1e44b04c4238bd8a75b03",
+      "bytes": 269,
+      "mtime_ns": 1791971271000000000
+    },
+    "attn_gen/data/generators/attn_drink_w24/train_done.json": {
+      "sha256": "8fd354bc3cf20a03ea98eefb2f6e2eb188e3dab56c655f8990b9f41730570331",
+      "bytes": 125,
+      "mtime_ns": 1791967164000000000
+    },
+    "attn_gen/data/generators/attn_eat_w24/config.json": {
+      "sha256": "43a27c69c95527a0956fd2bc059eb62e541ed7a2340f4fc521b568fce946b581",
+      "bytes": 1064,
+      "mtime_ns": 1791934357000000000
+    },
+    "attn_gen/data/generators/attn_eat_w24/model_100000.pt": {
+      "sha256": "7c93529b9b2edda1bef7b3466c4a0c37c3949d3ba22d9b808a4523592dfa2d00",
+      "bytes": 107729381,
+      "mtime_ns": 1791966870000000000
+    },
+    "attn_gen/data/generators/attn_eat_w24/samples_shard0.json": {
+      "sha256": "ce8b1f11b06a8ccb0c6230c5087c6ae8c02be3e91d864ed9175d471f475a8bdc",
+      "bytes": 267,
+      "mtime_ns": 1791971264000000000
+    },
+    "attn_gen/data/generators/attn_eat_w24/train_done.json": {
+      "sha256": "983dc1813146741d9895391b1b8282d9253f6c200f014aaafff2e404090936d4",
+      "bytes": 125,
+      "mtime_ns": 1791966870000000000
+    },
+    "data/deo_dedup/X.npy": {
+      "sha256": "0f92764bdea4bd0767b59ea0fd4cb944c8fd2fc1a50767a3f643c2f12dbe66d5",
+      "bytes": 2831022128,
+      "mtime_ns": 1791952525000000000
+    },
+    "data/deo_dedup/info.json": {
+      "sha256": "809f2c9caa7dcf229b5501fec0ba3f82078ed767a2f9559c1e6a3a1441476f75",
+      "bytes": 1088,
+      "mtime_ns": 1791952525000000000
+    },
+    "data/deo_dedup/meta.csv": {
+      "sha256": "a8fb0f322385e1755d9b7cce7b2530b695a3c57f61b9a476447dfdc6b3276479",
+      "bytes": 5790545,
+      "mtime_ns": 1791952525000000000
+    },
+    "data/deo_dedup/norm_train.json": {
+      "sha256": "d421211143a8d06609c99f91f59e8edab3c0cc13e7698c2c040d17d4a3e0b9b9",
+      "bytes": 633,
+      "mtime_ns": 1791952525000000000
+    },
+    "data/deo_dedup/split.json": {
+      "sha256": "86f0024956b12080917ddc100fd5a893621afff1d612102d91a9bdb37d14979c",
+      "bytes": 1662,
+      "mtime_ns": 1791952525000000000
+    },
+    "data/deo_dedup/volume_unit.json": {
+      "sha256": "4e9f00107f2b16df658874a8e32525b2cedcd2c02837735d8300ca5297ea4471",
+      "bytes": 40,
+      "mtime_ns": 1791952525000000000
+    }
+  },
+  "dataset_id": "c5f42ce592af4e6ba732e1a8877aa9cf9b10fc89880c500958a31e1f421c66e6",
+  "dataset_info": {
+    "source_csv": "/mnt/beegfs/home/elian.riveros/deo_data/raw/fullraws3_vivabem012_drink0eat1another2_94u_nowspr_noaer_acc_gyr_mag__coord__5sec_100hz.csv",
+    "source_bytes": 10283827366,
+    "source_sha256": "2fb9f4d045ad841b684730bdaeafb7354748275c9da39bc048ecfb23ef5aa6e6",
+    "labeler": "deo",
+    "n_windows": 157279,
+    "n_subjects": 94,
+    "nonfinite_values_set_to_zero": 0,
+    "class_counts": {
+      "DRINK": 10945,
+      "EAT": 11426,
+      "OTHER": 134908
+    },
+    "hand_by_class": {
+      "DRINK": [
+        {
+          "hand": "R",
+          "dominance": "D",
+          "n": 17138
+        }
+      ],
+      "EAT": [
+        {
+          "hand": "R",
+          "dominance": "D",
+          "n": 17992
+        }
+      ],
+      "OTHER": [
+        {
+          "hand": "L",
+          "dominance": "ND",
+          "n": 175281
+        },
+        {
+          "hand": "unknown",
+          "dominance": "unknown",
+          "n": 35918
+        }
+      ]
+    },
+    "seconds": 109.5,
+    "deduplicated_from": "/mnt/beegfs/home/elian.riveros/deo_data/deo",
+    "n_windows_before": 246329,
+    "duplicates_removed": 89050,
+    "same_timestamp_different_values_kept": 48
+  },
+  "partitions": {
+    "train": {
+      "subjects": [
+        "S1003",
+        "S1004",
+        "S1007",
+        "S1009",
+        "S1013",
+        "S1015",
+        "S1029",
+        "S1036",
+        "S1039",
+        "S1044",
+        "S1045",
+        "S1046",
+        "S1047",
+        "S1048",
+        "S1052",
+        "S1054",
+        "S1055",
+        "S1061",
+        "S1063",
+        "S1064",
+        "S1065",
+        "S1067",
+        "S1069",
+        "S1070",
+        "S1073",
+        "S1074",
+        "S1075",
+        "S1078",
+        "S1079",
+        "S1080",
+        "S1082",
+        "S1084",
+        "S1348",
+        "S1349",
+        "S1350",
+        "S1355",
+        "S1356",
+        "S1358",
+        "S1359",
+        "S1500",
+        "S1533",
+        "S1535",
+        "S1536",
+        "S1538",
+        "S1539",
+        "S1615",
+        "S1659",
+        "S1686",
+        "S1687",
+        "S1688",
+        "S1690",
+        "S1692",
+        "S1693",
+        "S1694",
+        "S1696"
+      ],
+      "n_subjects": 55,
+      "windows": 92053,
+      "class_counts": {
+        "2": 78957,
+        "1": 6697,
+        "0": 6399
+      }
+    },
+    "val": {
+      "subjects": [
+        "S1008",
+        "S1011",
+        "S1050",
+        "S1057",
+        "S1071",
+        "S1345",
+        "S1351",
+        "S1532",
+        "S1543",
+        "S1614"
+      ],
+      "n_subjects": 10,
+      "windows": 16774,
+      "class_counts": {
+        "2": 14385,
+        "1": 1197,
+        "0": 1192
+      }
+    },
+    "test": {
+      "subjects": [
+        "S1001",
+        "S1002",
+        "S1006",
+        "S1010",
+        "S1012",
+        "S1049",
+        "S1053",
+        "S1066",
+        "S1068",
+        "S1072",
+        "S1076",
+        "S1077",
+        "S1081",
+        "S1347",
+        "S1352",
+        "S1353",
+        "S1357",
+        "S1360",
+        "S1534",
+        "S1540",
+        "S1541",
+        "S1542",
+        "S1544",
+        "S1562",
+        "S1672",
+        "S1684",
+        "S1685",
+        "S1689",
+        "S1691"
+      ],
+      "n_subjects": 29,
+      "windows": 48452,
+      "class_counts": {
+        "2": 41566,
+        "1": 3532,
+        "0": 3354
+      }
+    }
+  },
+  "normalization_recomputed": {
+    "mean": [
+      -1.4617988311239087,
+      -5.113917420988482,
+      3.354676059593179,
+      -1.0333112411410772,
+      1.311118840203258,
+      -0.26232381309802616,
+      -1.4807600264212482,
+      -8.189005959922143,
+      4.536087032551814
+    ],
+    "std": [
+      12.624899004551828,
+      13.767320561900304,
+      11.918610378482054,
+      56.83595650408536,
+      33.83272348821728,
+      45.40174073783284,
+      15.7185844006159,
+      14.772647605787558,
+      22.82819718454963
+    ],
+    "axes": [
+      "acc_x",
+      "acc_y",
+      "acc_z",
+      "gyr_x",
+      "gyr_y",
+      "gyr_z",
+      "mag_x",
+      "mag_y",
+      "mag_z"
+    ],
+    "n_values_per_axis": 46026500
+  },
+  "generator_provenance": {
+    "drink": {
+      "data": {
+        "class": "drink",
+        "window": 24,
+        "stride": 12,
+        "n_segments": 255960,
+        "n_source_windows": 6399,
+        "train_subjects": 55,
+        "subjects_used": [
+          "S1003",
+          "S1004",
+          "S1007",
+          "S1009",
+          "S1013",
+          "S1015",
+          "S1029",
+          "S1036",
+          "S1039",
+          "S1044",
+          "S1045",
+          "S1046",
+          "S1047",
+          "S1048",
+          "S1052",
+          "S1054",
+          "S1055",
+          "S1061",
+          "S1063",
+          "S1064",
+          "S1065",
+          "S1067",
+          "S1069",
+          "S1070",
+          "S1073",
+          "S1074",
+          "S1075",
+          "S1078",
+          "S1079",
+          "S1080",
+          "S1082",
+          "S1084",
+          "S1348",
+          "S1349",
+          "S1350",
+          "S1355",
+          "S1356",
+          "S1358",
+          "S1359",
+          "S1500",
+          "S1533",
+          "S1535",
+          "S1536",
+          "S1538",
+          "S1539",
+          "S1615",
+          "S1659",
+          "S1686",
+          "S1687",
+          "S1688",
+          "S1690",
+          "S1692",
+          "S1693",
+          "S1694",
+          "S1696"
+        ],
+        "val_or_test_subjects_used": [],
+        "max_abs_acc": 156.96,
+        "windows_dropped_implausible_acc": 0,
+        "subjects_with_dropped_windows": []
+      },
+      "generator": {
+        "hidden_size": 256,
+        "num_heads": 4,
+        "n_encoder": 1,
+        "n_decoder": 3,
+        "mlp_ratio": 4.0,
+        "diffusion_steps": 500,
+        "noise_schedule": "cosine",
+        "loss": "MSE_MMD",
+        "predict_xstart": true,
+        "batch_size": 512,
+        "lr": 0.0001,
+        "lr_anneal_steps": 300000,
+        "mmd_alpha": 0.0005,
+        "window": 24,
+        "n_features": 9,
+        "arch": "attn",
+        "data": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup/generator/drink_w24.npy",
+        "n_train_segments": 255960,
+        "seed": 0,
+        "scaler": {
+          "lo": [
+            -27.301082611083984,
+            -57.635616302490234,
+            -23.779211044311523,
+            -744.8701782226562,
+            -509.3200988769531,
+            -493.57012939453125,
+            -49.07999801635742,
+            -44.57999801635742,
+            -25.3799991607666
+          ],
+          "hi": [
+            30.368053436279297,
+            41.644744873046875,
+            47.232810974121094,
+            1419.810302734375,
+            401.8000793457031,
+            480.2001037597656,
+            29.51999855041504,
+            35.81999969482422,
+            72.1199951171875
+          ]
+        },
+        "scaler_data": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup/generator/drink_w24.npy"
+      },
+      "training": {
+        "steps": 100000,
+        "n_params": 8971297,
+        "seconds_this_run": 32804.7,
+        "gpu": "NVIDIA L40S",
+        "torch": "2.2.2+cu121"
+      },
+      "sampling": {
+        "checkpoint": "/mnt/beegfs/home/elian.riveros/deo_runs_r1_02_attention_ablation/attn_gen_cabigru1/generators/attn_drink_w24/model_100000.pt",
+        "arch": "attn",
+        "n": 275037,
+        "window": 24,
+        "respacing": 500,
+        "seconds_this_run": 4101.3,
+        "gpu": "NVIDIA L40S"
+      },
+      "all_segments_match_real_train": true
+    },
+    "eat": {
+      "data": {
+        "class": "eat",
+        "window": 24,
+        "stride": 12,
+        "n_segments": 267880,
+        "n_source_windows": 6697,
+        "train_subjects": 55,
+        "subjects_used": [
+          "S1003",
+          "S1004",
+          "S1007",
+          "S1009",
+          "S1013",
+          "S1015",
+          "S1029",
+          "S1036",
+          "S1039",
+          "S1044",
+          "S1045",
+          "S1046",
+          "S1047",
+          "S1048",
+          "S1052",
+          "S1054",
+          "S1055",
+          "S1061",
+          "S1063",
+          "S1064",
+          "S1065",
+          "S1067",
+          "S1069",
+          "S1070",
+          "S1073",
+          "S1074",
+          "S1075",
+          "S1078",
+          "S1079",
+          "S1080",
+          "S1082",
+          "S1084",
+          "S1348",
+          "S1349",
+          "S1350",
+          "S1355",
+          "S1356",
+          "S1358",
+          "S1359",
+          "S1500",
+          "S1533",
+          "S1535",
+          "S1536",
+          "S1538",
+          "S1539",
+          "S1615",
+          "S1659",
+          "S1686",
+          "S1687",
+          "S1688",
+          "S1690",
+          "S1692",
+          "S1693",
+          "S1694",
+          "S1696"
+        ],
+        "val_or_test_subjects_used": [],
+        "max_abs_acc": 156.96,
+        "windows_dropped_implausible_acc": 0,
+        "subjects_with_dropped_windows": []
+      },
+      "generator": {
+        "hidden_size": 256,
+        "num_heads": 4,
+        "n_encoder": 1,
+        "n_decoder": 3,
+        "mlp_ratio": 4.0,
+        "diffusion_steps": 500,
+        "noise_schedule": "cosine",
+        "loss": "MSE_MMD",
+        "predict_xstart": true,
+        "batch_size": 512,
+        "lr": 0.0001,
+        "lr_anneal_steps": 300000,
+        "mmd_alpha": 0.0005,
+        "window": 24,
+        "n_features": 9,
+        "arch": "attn",
+        "data": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup/generator/eat_w24.npy",
+        "n_train_segments": 267880,
+        "seed": 0,
+        "scaler": {
+          "lo": [
+            -29.388826370239258,
+            -60.09685516357422,
+            -28.819005966186523,
+            -818.2301635742188,
+            -592.8301391601562,
+            -477.7500915527344,
+            -67.19999694824219,
+            -492.8999938964844,
+            -1285.260009765625
+          ],
+          "hi": [
+            44.66622543334961,
+            78.36222076416016,
+            67.89237976074219,
+            721.3501586914062,
+            579.7401123046875,
+            672.14013671875,
+            412.5,
+            36.89999771118164,
+            68.76000213623047
+          ]
+        },
+        "scaler_data": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup/generator/eat_w24.npy"
+      },
+      "training": {
+        "steps": 100000,
+        "n_params": 8971297,
+        "seconds_this_run": 32511.9,
+        "gpu": "NVIDIA L40S",
+        "torch": "2.2.2+cu121"
+      },
+      "sampling": {
+        "checkpoint": "/mnt/beegfs/home/elian.riveros/deo_runs_r1_02_attention_ablation/attn_gen_cabigru1/generators/attn_eat_w24/model_100000.pt",
+        "arch": "attn",
+        "n": 275037,
+        "window": 24,
+        "respacing": 500,
+        "seconds_this_run": 4094.2,
+        "gpu": "NVIDIA L40S"
+      },
+      "all_segments_match_real_train": true
+    }
+  },
+  "original_export_checksums": {
+    "attn_gen/data/corpus_diff_attn_x1/corpus.npy": true,
+    "attn_gen/data/corpus_diff_attn_x1/labels.npy": true,
+    "attn_gen/data/corpus_diff_attn_x1/manifest.json": true,
+    "attn_gen/data/generator_data/drink_w24.json": true,
+    "attn_gen/data/generator_data/drink_w24.npy": true,
+    "attn_gen/data/generator_data/eat_w24.json": true,
+    "attn_gen/data/generator_data/eat_w24.npy": true,
+    "attn_gen/data/generators/attn_drink_w24/config.json": true,
+    "attn_gen/data/generators/attn_drink_w24/model_100000.pt": true,
+    "attn_gen/data/generators/attn_drink_w24/samples_shard0.json": true,
+    "attn_gen/data/generators/attn_drink_w24/train_done.json": true,
+    "attn_gen/data/generators/attn_eat_w24/config.json": true,
+    "attn_gen/data/generators/attn_eat_w24/model_100000.pt": true,
+    "attn_gen/data/generators/attn_eat_w24/samples_shard0.json": true,
+    "attn_gen/data/generators/attn_eat_w24/train_done.json": true
+  },
+  "corpus_provenance_basis": "Export attn.sh --start corpus, generator records and SHA256SUMS. Original sample shards are not exported; full generation replay has not been performed.",
+  "steps_per_epoch": 720,
+  "supervised_budgets": {
+    "standard": 36000,
+    "extended": 144000
+  },
+  "git_sha": "d8748dde982ca3c6eea66876a632882e2efc3d24",
+  "git_status": " M ../.gitignore\n?? ./\n?? ../prompt_a2_corpus.md\n",
+  "archive_records": 373,
+  "reusable_runs": 0,
+  "blockers": []
+}

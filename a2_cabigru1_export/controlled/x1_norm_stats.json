@@ -1,0 +1,37 @@
+{
+  "mean": [
+    -2.600045733510101,
+    -4.665151202758202,
+    5.689588330702878,
+    12.88680512519515,
+    3.9619093086554935,
+    11.26412583831526,
+    -4.035746660895514,
+    -5.5533165696161,
+    11.110766265913124
+  ],
+  "std": [
+    3.5950244398773137,
+    3.942593106624554,
+    3.133624005514522,
+    42.34703221755237,
+    22.256263547191434,
+    30.13162107022556,
+    21.48048359102978,
+    13.53982304158641,
+    17.796167581115316
+  ],
+  "axes": [
+    "acc_x",
+    "acc_y",
+    "acc_z",
+    "gyr_x",
+    "gyr_y",
+    "gyr_z",
+    "mag_x",
+    "mag_y",
+    "mag_z"
+  ],
+  "n_values_per_axis": 6548000,
+  "provenance": "Statistics fitted only on the 13,096 synthetic windows in attention PaD-TS corpus x1; no real validation or test data were used. Numeric mean/std values match runs_attn/pretrain/diff_attn_x1_es/seed30-34/norm_used.json."
+}

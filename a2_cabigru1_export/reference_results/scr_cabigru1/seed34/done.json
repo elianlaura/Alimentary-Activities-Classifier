@@ -1,0 +1,67 @@
+{
+  "config": {
+    "data_dir": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup",
+    "split": null,
+    "pretrained": "none",
+    "out_dir": "/mnt/beegfs/home/elian.riveros/deo_runs_r1_02_attention_ablation/screen_scratch/finetune/deo_dedup/scratch_cabigru/seed34",
+    "seed": 34,
+    "head": "deep",
+    "activation": "gelu",
+    "n_dense": 200,
+    "lr": 0.0001,
+    "epochs": 50,
+    "batch_size": 128,
+    "encoder_lr_mult": 1.0,
+    "gamma": 3.0,
+    "patience": 20,
+    "early_stop_monitor": "val_accuracy",
+    "norm": "none",
+    "deterministic": false
+  },
+  "class_alpha": [
+    4.795176329634839,
+    4.5818027972724105,
+    0.38862081048334324
+  ],
+  "n_windows": {
+    "train": 92053,
+    "val": 16774,
+    "test": 48452
+  },
+  "n_subjects": {
+    "train": 55,
+    "val": 10,
+    "test": 29
+  },
+  "epochs_run": 50,
+  "best_epoch": 32,
+  "val_balanced_accuracy": 0.8719718746345225,
+  "test_balanced_accuracy": 0.8555670024844133,
+  "n_params": 546874,
+  "timing_s": {
+    "load_data": 3.11,
+    "fit": 1080.74,
+    "predict_train": 2.61,
+    "predict_val": 0.39,
+    "predict_test": 1.02
+  },
+  "environment": {
+    "python": "3.10.21",
+    "host": "gpu01",
+    "slurm_job_id": "29818",
+    "slurm_array_task_id": "4",
+    "cuda_visible_devices": "0",
+    "numpy": "2.2.6",
+    "tensorflow": "2.20.0",
+    "keras": "3.12.1",
+    "gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA H200"
+    ]
+  },
+  "encoder_variant": "cabigru",
+  "encoder_config": {},
+  "encoder_params": 348215
+}

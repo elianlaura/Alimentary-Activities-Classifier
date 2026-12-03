@@ -1,0 +1,77 @@
+{
+  "config": {
+    "data_dir": "/mnt/beegfs/home/elian.riveros/deo_data/deo_dedup",
+    "split": null,
+    "pretrained": "/mnt/beegfs/home/elian.riveros/deo_runs_r1_02_attention_ablation/round_i/pretrain/diff_gru_nbh_full_x1_es_F1_F5_dec5bn/seed32/autoencoder.keras",
+    "out_dir": "/mnt/beegfs/home/elian.riveros/deo_runs_r1_02_attention_ablation/round_i_strong/finetune/deo_dedup/diff_gru_nbh_full_x1_es_F1_F5_dec5bn_ep200bal_aug_strong/seed32",
+    "seed": 32,
+    "head": "deep",
+    "activation": "gelu",
+    "n_dense": 200,
+    "lr": 0.0001,
+    "epochs": 200,
+    "batch_size": 128,
+    "encoder_lr_mult": 1.0,
+    "gamma": 3.0,
+    "patience": 20,
+    "early_stop_monitor": "val_balanced_accuracy",
+    "norm": "none",
+    "deterministic": false
+  },
+  "class_alpha": [
+    4.795176329634839,
+    4.5818027972724105,
+    0.38862081048334324
+  ],
+  "n_windows": {
+    "train": 92053,
+    "val": 16774,
+    "test": 48452
+  },
+  "n_subjects": {
+    "train": 55,
+    "val": 10,
+    "test": 29
+  },
+  "epochs_run": 74,
+  "best_epoch": 54,
+  "val_balanced_accuracy": 0.931983760833088,
+  "test_balanced_accuracy": 0.9209085911320555,
+  "n_params": 599427,
+  "timing_s": {
+    "load_data": 31.45,
+    "fit": 1909.93,
+    "predict_train": 15.41,
+    "predict_val": 0.68,
+    "predict_test": 1.9
+  },
+  "environment": {
+    "python": "3.10.21",
+    "host": "gpu04",
+    "slurm_job_id": "30739",
+    "slurm_array_task_id": "2",
+    "cuda_visible_devices": "0",
+    "numpy": "2.2.6",
+    "tensorflow": "2.20.0",
+    "keras": "3.12.1",
+    "gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA L40S"
+    ]
+  },
+  "augmentation": {
+    "transforms": [
+      "noise",
+      "scale",
+      "rot"
+    ],
+    "prob": 0.5,
+    "noise_sigma": 0.1,
+    "scale_sigma": 0.2,
+    "rot_max_deg": 30.0,
+    "drink_alpha_mult": 1.0,
+    "label_smoothing": 0.0
+  }
+}

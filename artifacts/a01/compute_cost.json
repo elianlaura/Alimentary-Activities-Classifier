@@ -1,0 +1,13 @@
+{
+  "supervised_gpu_hours": 33.51202859767868,
+  "pretraining_gpu_hours_once_per_seed": 0.11253064920453147,
+  "generator_training_seconds_historical": {
+    "drink": 32804.7,
+    "eat": 32511.9
+  },
+  "generator_sampling_seconds_historical": {
+    "drink": 4101.3,
+    "eat": 4094.2
+  },
+  "cost_scope": "Allocated one-GPU training wall time including validation/checkpointing. Historical generator cost amortized across corpus reuse; energy not measured."
+}

@@ -1,0 +1,27 @@
+{
+  "protocol": "sac2027_a01_v1",
+  "seeds": [30, 31, 32, 33, 34],
+  "data_dir": "data/deo_dedup",
+  "corpus_dir": "attn_gen/data/corpus_diff_attn_x1",
+  "generator_dir": "attn_gen/data",
+  "model": "cabigru1",
+  "head": "deep",
+  "normalization": "real_train_zscore_after_raw_augmentation",
+  "supervised": {
+    "optimizer": "Adam", "lr": 0.0003, "batch_size": 128,
+    "gamma": 3.0, "standard_epochs": 50, "extended_epochs": 200,
+    "lr_schedule": "constant", "early_stopping": false,
+    "selection": "validation_balanced_accuracy_first_maximum"
+  },
+  "pretraining": {
+    "optimizer": "RMSprop", "lr": 0.0001, "batch_size": 256,
+    "epochs": 20, "output": "linear", "loss": "mse",
+    "selection": "final_update", "real_validation_exposure": false
+  },
+  "augmentation": {
+    "transforms": ["rot", "scale", "noise"], "prob": 0.5,
+    "noise_sigma": 0.1, "scale_sigma": 0.2, "rot_max_deg": 30.0
+  },
+  "bootstrap": {"resamples": 20000, "seed": 20270101},
+  "priority": ["E4", "E6", "E7", "E2", "E3", "E1", "E5", "E8"]
+}

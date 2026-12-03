@@ -1,0 +1,41 @@
+{
+  "autoencoder": "/mnt/beegfs/home/elian.riveros/deo_runs_replica_dedup_perclass/pretrain/diff_gru_x1_es/seed32/autoencoder.keras",
+  "corpus": "/mnt/beegfs/home/elian.riveros/deo_runs_replica_dedup_perclass/corpora/diff_gru_x1",
+  "n_windows": 13096,
+  "epochs": 1000,
+  "batch_size": 256,
+  "lr": 0.0001,
+  "norm": "corpus",
+  "output": "sigmoid",
+  "seed": 32,
+  "n_params": 498548,
+  "early_stop_patience": 20,
+  "epochs_run": 502,
+  "selected_epoch": 482,
+  "val_max_abs_acc": 156.96,
+  "val_windows_dropped": 4,
+  "n_val_monitor_windows": 5000,
+  "final_train_mse": 0.9728032350540161,
+  "final_real_val_mse": 1.6626447439193726,
+  "selected_train_mse": 0.9734514355659485,
+  "selected_real_val_mse": 1.6618783473968506,
+  "timing_s": {
+    "pretrain_fit": 4586.05
+  },
+  "environment": {
+    "python": "3.10.21",
+    "host": "gpu01",
+    "slurm_job_id": "28238",
+    "slurm_array_task_id": "2",
+    "cuda_visible_devices": "0",
+    "numpy": "2.2.6",
+    "tensorflow": "2.20.0",
+    "keras": "3.12.1",
+    "gpus": [
+      "/physical_device:GPU:0"
+    ],
+    "gpu_names": [
+      "NVIDIA H200"
+    ]
+  }
+}

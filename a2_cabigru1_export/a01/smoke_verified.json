@@ -1,0 +1,35 @@
+{
+  "sources": {
+    "a01/analyze.py": "b11959e64d47f53fff323ef12eff5da7e9a2f321b2aefb2d0816839a286e8754",
+    "a01/audit.py": "406f88251e9cff166cb00b394e29b36b7385d68da18d372601e1e8d29d6e655e",
+    "a01/common.py": "ef8e396c0fddd227f1469e4f1a579a87bb6e13670769e389257074647e45eace",
+    "a01/factorial_stats.py": "c5a6949baa86dd9c0f21ece334c7fedc4864e566c1a7d0c25f7eecfe690a6129",
+    "a01/plan.py": "6bbbbe19c87558549bd77c25abe17b19b7ab7da2f9783b6085bcc7f35264130f",
+    "a01/run.sbatch": "82bdb4349b96db7c03640dea170b886159fa831d84cc4ce79f9ace225dd264f0",
+    "a01/test_protocol.py": "75feef838e3c6dd5cdfe06558d393cfe45d626ec5338123cce5a19a4c88c7563",
+    "code/deo/__init__.py": "707b8abab746aa7b98adb0246c88d729e6fcecdcae1bdb9bb2e21085a2d0355c",
+    "code/deo/corpora.py": "70699b3198907de261e5c518635246d4b50f4f8eda99bb91cdcbf4323346ba75",
+    "code/deo/io.py": "68bec42f9fc3d4bf991d286a321afc4bf7be07176246e9e596877c3019d9040b",
+    "code/deo/metrics.py": "d9506c19031ce88878347f8fde070ed04bf42918d8491c3814791b62f7587328",
+    "code/deo/models.py": "edcae1b1f1a4090859d1958d3c949cacb6e4b270d19c82f03e471b3f73772903",
+    "code/deo/norm.py": "b6f4ee04b3b408dd415dc5029a4e8c50c2331a68b9c958af962ae1aa1488c8fe",
+    "code/deo/splits.py": "6af6c5cff259befac43f693daecba8662619e3a1b4532e1e7cb16cb0b4f10d35",
+    "code/deo/utils.py": "55fcceeb1e2f553eec36ccd3e078871b3c5055f621bf9c564f0d3992ec85b4a4",
+    "code/scripts/factorial_train.py": "d2a6da821b255290b9edcf59beecdd8ab5dab0b6ffae83aeb82b28e5a0698341",
+    "code/scripts/finetune_aug.py": "b2c3b9e1c7c81d90d95a43d7bbd36db63b9ad1e20c7ba794fcdd63518fed0dfa"
+  },
+  "config_sha256": "43d958cde9b6e0becf35fdb8e92a8708309308e5da9ff516454b54446a608a72",
+  "dataset_id": "c5f42ce592af4e6ba732e1a8877aa9cf9b10fc89880c500958a31e1f421c66e6",
+  "conditions": [
+    "E1",
+    "E2",
+    "E3",
+    "E4",
+    "E5",
+    "E6",
+    "E7",
+    "E8"
+  ],
+  "resume_test": "E4 interrupted/resumed matches uninterrupted loss, updates, validation BA and probabilities (rtol=1e-6, atol=1e-7)",
+  "test_set_accessed": false
+}
